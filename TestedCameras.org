@@ -1,18 +1,22 @@
+* GigEVision
+
 ** Cameras working with Aravis
 
 |Vendor              |Model                |Display|Frame rate|Exposure|Gain|Snapshot |Version  |
 |--------------------+---------------------+-------+----------+--------+----+---------+---------|
 |Basler              |acA640-100GC         | X     | X        | X      | X  | X       | 0.1.11  |
 |Basler              |acA1300-30GC         | X     | X        | X      | X  | X       | 0.1.10  |
+|Basler              |acA1300-60GM         | X     | X        | X      | X  | X       | 0.4.0   |
 |Basler              |scA780-54GM          | X     | X        | X      | X  | X       | 0.1.10  |
 |Basler              |scA1390-17GC         | X     | X        | X      | X  | X       | 0.1.10  |
 |Basler              |scA1400-30GM         | X     | X        | X      | X  | X       | 0.1.10  |
 |Dalsa               |Spyder3 SG-11-01K80  |  ?    | ?        | ?      | ?  | ?       | 0.1.10  |
 |FLIR                |A35                  | X     |          |        |    |         | 0.1.15  |
 |Prosilica           |GC1380H              | X     | X        | X      | X  | X       | 0.1.10  |
-|Smartek             |GC651M               | X     | X        | X      | X  | X       | 0.2.0   |
+|Smartek             |GC651M               | X     | X        | X      | X  | X       | 0.4.0   |
 |Smartek             |GC781M               | X     | X        | X      | X  | X       | 0.2.0   |
-|Smartek             |GC1392M              | X     | X        | X      | X  | X       | 0.2.0   |
+|Smartek             |GC1392M              | X     | X        | X      | X  | X       | 0.3.8   |
+|Smartek             |GC1281M              | X     | X        | X      | X  | X       | 0.4.0   |
 |The Imaging Source  |DMK23G618            | X     | X        | X      | X  | X       | 0.2.2   |
 |The Imaging Source  |DMK23GV024           | X     | X        | X      | X  |         | 0.2.2   |
 |The Imaging Source  |DMK23G445            | X     | X        | X      | X  |         | 0.2.2   |
@@ -29,3 +33,9 @@
 ** Cameras working with aravis with quirks
 
 |Stemmer             | CVC GE              | 0.2   | The colors are wrongly mapped with old firmware version  |
+
+* USB3Vision
+
+** Cameras working with aravis with quirks
+
+|Basler              | acA1920-25um        | 0.5.1 | Binning doesn't work |
