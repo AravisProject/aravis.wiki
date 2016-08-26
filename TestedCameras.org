@@ -12,6 +12,7 @@
 |Basler              |scA1400-30GM         | X     | X        | X      | X  | X       | 0.1.10  |
 |Dalsa               |Spyder3 SG-11-01K80  |  ?    | ?        | ?      | ?  | ?       | 0.1.10  |
 |FLIR                |A35                  | X     |          |        |    |         | 0.1.15  |
+|PointGrey           |BFLY-PGE-14S2C-CS    | X     | X        | X      | X  | X       | 0.4.0   |
 |Prosilica           |GC1380H              | X     | X        | X      | X  | X       | 0.1.10  |
 |Smartek             |GC651M               | X     | X        | X      | X  | X       | 0.4.0   |
 |Smartek             |GC781M               | X     | X        | X      | X  | X       | 0.2.0   |
@@ -36,6 +37,6 @@
 
 * USB3Vision
 
-** Cameras working with aravis with quirks
-
-|Basler              | acA1920-25um        | 0.5.1 | Binning doesn't work |
+|Vendor              |Model                |Display|Frame rate|Exposure|Gain|Snapshot |Version  |
+|--------------------+---------------------+-------+----------+--------+----+---------+---------|
+|Basler              | acA1920-25um        | X     | X        | X      | X  | X       | 0.5.2   |
