@@ -5,7 +5,7 @@
 |Vendor              |Model                |Display|Frame rate|Exposure|Gain|Snapshot |Version  |
 |--------------------+---------------------+-------+----------+--------+----+---------+---------|
 |Basler              |acA640-100GC         | X     | X        | X      | X  | X       | 0.1.11  |
-|Basler              |acA1300-30GC         | X     | X        | X      | X  | X       | 0.1.10  |
+|Basler              |acA1300-30GC         | X     | X        | X      | X  | X       | 0.4.0  |
 |Basler              |acA1300-60GM         | X     | X        | X      | X  | X       | 0.4.0   |
 |Basler              |scA780-54GM          | X     | X        | X      | X  | X       | 0.1.10  |
 |Basler              |scA1390-17GC         | X     | X        | X      | X  | X       | 0.1.10  |
@@ -23,7 +23,7 @@
 |The Imaging Source  |DMK23GM021           | X     | X        | X      | X  |         | 0.2.2   |
 |The Imaging Source  |DMK23G274            | X     | X        | X      | X  | X       | 0.2.2   |
 |The Imaging Source  |DMK23GP031           | X     | X        | X      | X  |         | 0.2.2   |
-|The Imaging Source  |DFK23G618            | X     | X        | X      | X  | X       | 0.2.2   |
+|The Imaging Source  |DFK23G618            | X     | X        | X      | X  | X       | 0.4.0   |
 |The Imaging Source  |DFK23GV024           | X     | X        | X      | X  |         | 0.2.2   |
 |The Imaging Source  |DFK23G445            | X     | X        | X      | X  |         | 0.2.2   |
 |The Imaging Source  |DFK23GM021           | X     | X        | X      | X  |         | 0.2.2   |
