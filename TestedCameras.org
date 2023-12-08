@@ -1,5 +1,7 @@
 * GigEVision
 
+/Outdated document/
+
 ** Cameras working with Aravis
 
 |Vendor              |Model                |Display|Frame rate|Exposure|Gain|Snapshot |Version  |
